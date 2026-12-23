@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="id">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>CitraKu - Pengolahan Citra</title>
+    <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>CitraKu</h1>
+        <p>Ubah, analisis, perbaiki, dan kecilkan ukuran gambar.</p>
+    </header>
+
+    <div class="wrap">
+        <nav id="nav"></nav>
+
+    <main>
+        <div class="bar">
+            <label class="f">
+            <b>Pilih citra utama</b>
+            <input type="file" id="fa" accept="image/*">
+            <span>Belum ada file</span>
+            </label>
+        <label class="f" title="Untuk aritmetika, logika, dan matching">
+            <b>Pilih citra kedua</b>
+            <input type="file" id="fb" accept="image/*">
+            <span>Belum ada file</span>
+        </label>
+        <button class="act" id="use">Jadikan hasil sebagai input</button>
+        <button class="act" id="reset">Reset</button>
+        <button class="act" id="save">Unduh hasil</button>
+        </div>
+
+        <h2 id="title"></h2>
+        <div id="tabs" class="bar"></div>
+        <div id="ctl"></div>
+
+        <div class="imgs">
+        <figure>
+            <canvas id="ca"></canvas>
+            <figcaption>Citra input</figcaption>
+        </figure>
+        <figure id="fig2">
+            <canvas id="cb"></canvas>
+            <figcaption>Citra kedua</figcaption>
+        </figure>
+        <figure id="figd">
+            <canvas id="cd"></canvas>
+            <figcaption>Citra terdegradasi</figcaption>
+        </figure>
+        <figure>
+            <canvas id="co"></canvas>
+            <figcaption>Hasil</figcaption>
+        </figure>
+        </div>
+
+        <div id="info" class="scroll"></div>
+        <div class="note" id="note"></div>
+
+        <div id="hbox">
+        <label>
+            Histogram
+            <select id="hm">
+            <option>Grayscale</option>
+            <option>RGB</option>
+            <option>Normalisasi</option>
+            </select>
+        </label>
+        <div class="imgs">
+            <figure>
+            <canvas id="h1" width="400" height="180"></canvas>
+            <figcaption>Input</figcaption>
+            </figure>
+        <figure>
+            <canvas id="h2" width="400" height="180"></canvas>
+            <figcaption>Hasil</figcaption>
+            </figure>
+        </div>
+        </div>
+    </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

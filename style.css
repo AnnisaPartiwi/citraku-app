@@ -1,0 +1,232 @@
+:root {
+  --a: #16697A;
+  --b: #489FB5;
+  --c: #82C0CC;
+  --d: #EDE7E3;
+  --e: #FFA62B;
+  --t: #17282c;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--d);
+  color: var(--t);
+  font: 15px/1.5 'Work Sans', Arial, sans-serif;
+}
+
+/* Header & Navigasi */
+header {
+  background: var(--a);
+  color: #fff;
+  padding: 16px 24px;
+}
+
+header p {
+  margin: 0;
+}
+
+h1 {
+  margin: 0;
+  font-size: 28px;
+}
+
+h2 {
+  margin: 12px 0;
+}
+
+.wrap {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 230px 1fr;
+  grid-template-rows: 1fr;
+}
+
+nav {
+  background: var(--c);
+  padding: 8px 0;
+}
+
+nav button {
+  display: block;
+  width: 100%;
+  text-align: left;
+  border: 0;
+  background: none;
+  padding: 10px 16px;
+  font: inherit;
+  cursor: pointer;
+}
+
+nav button.on {
+  background: var(--a);
+  color: #fff;
+}
+
+#tabs {
+  gap: 0;
+  border-bottom: 2px solid var(--a);
+}
+
+#tabs[hidden] {
+  display: none;
+}
+
+#tabs button {
+  border: 0;
+  background: none;
+  padding: 8px 14px;
+  font: inherit;
+  cursor: pointer;
+}
+
+#tabs button.on {
+  background: var(--a);
+  color: #fff;
+}
+
+/* Konten Utama & Kontrol */
+main {
+  padding: 24px 32px;
+  min-width: 0;
+}
+
+.bar,
+#ctl {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.bar {
+  align-items: stretch;
+}
+
+input,
+select {
+  font: inherit;
+}
+
+label.f,
+button.act {
+  background: var(--b);
+  color: #fff;
+  border: 0;
+  padding: 7px 14px;
+  font: inherit;
+  cursor: pointer;
+}
+
+label.f {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-width: 200px;
+  line-height: 1.3;
+}
+
+label.f input {
+  position: absolute;
+  opacity: 0;
+  width: 1px;
+  height: 1px;
+  max-width: 200px;
+}
+
+label.f span {
+  font-size: 12px;
+  max-width: 220px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+label.f:focus-within,
+button:focus-visible {
+  outline: 3px solid var(--e);
+}
+
+button.act.go {
+  background: var(--e);
+  color: var(--t);
+  font-weight: 700;
+}
+
+/* Area Gambar & Catatan */
+.imgs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  align-items: flex-start;
+}
+
+figure {
+  margin: 0;
+  background: #fff;
+  padding: 8px;
+  flex: 1 1 260px;
+  max-width: 420px;
+}
+
+canvas {
+  max-width: 100%;
+  height: auto;
+}
+
+.note {
+  border-left: 6px solid var(--e);
+  background: #fff;
+  padding: 10px 14px;
+  margin: 14px 0;
+  max-width: 1000px;
+}
+
+/* Info & Tabel */
+#info {
+  margin-top: 28px;
+}
+
+#info table {
+  margin-bottom: 12px;
+}
+
+.scroll {
+  overflow-x: auto;
+}
+
+table {
+  border-collapse: collapse;
+  background: #fff;
+}
+
+td,
+th {
+  border: 1px solid var(--c);
+  padding: 5px 10px;
+  text-align: right;
+}
+
+/* Responsif */
+@media (max-width: 700px) {
+  .wrap {
+    grid-template-columns: 1fr;
+  }
+
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+  }
+
+  nav button {
+    width: auto;
+  }
+}
